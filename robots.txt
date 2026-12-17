@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://justrelabl.com/sitemap.xml
